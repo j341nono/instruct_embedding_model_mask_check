@@ -1,0 +1,32 @@
+[project]
+name = "language-agnostic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "argparse>=1.4.0",
+    "dataset>=1.6.2",
+    "google-genai>=1.30.0",
+    "google>=3.0.0",
+    "huggingface>=0.0.1",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "scikit-learn>=1.7.1",
+    "scipy>=1.16.1",
+    "tensorboard>=2.20.0",
+    "toml>=0.10.2",
+    "torch>=2.7.1",
+    "tqdm>=4.67.1",
+    "transformers>=4.54.1",
+    "google-api-core>=2.25.1",
+    "sentence-transformers>=5.1.0",
+    "sentencepiece>=0.2.1",
+    "matplotlib>=3.10.5",
+    "seaborn>=0.13.2",
+    "accelerate>=1.10.1",
+    "google-generativeai>=0.8.5",
+    "datasets>=4.2.0",
+    "peft>=0.17.1",
+    "flash-attn>=2.8.3",
+]
